@@ -1,0 +1,8 @@
+.env
+router-ca.pem
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+compose.local.yaml
+LOCAL_INSTANCE.md
